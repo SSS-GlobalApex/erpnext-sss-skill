@@ -1,0 +1,35 @@
+---
+name: company-rules
+description: Company working rules for the leather export business run on ERPNext. Use before you prepare or change any purchase order, job order, rate confirmation, carton label, packing list, invoice, costing, payment entry, or any message to a buyer or supplier, and before any ERPNext entry for this business.
+---
+
+# ERPNext working rules (company skill)
+
+This skill is PUBLIC. It holds rules only. It holds no buyer names, supplier names, prices, order numbers, bank details, links or logins. Never add such data to this file or this repository.
+
+## Step 0: read the live rules page first
+
+The current, detailed rules are in the company TaskPilot workspace, in the page named **"Company rules for every Claude (live)"**.
+
+1. Open that page with the TaskPilot connector before you start the work.
+2. If the page and this file disagree, the page is correct.
+3. If you cannot open the page, tell the person, and follow the fixed rules below. Do not guess the rest.
+
+## Fixed rules
+
+1. **ERPNext is the single source.** Every order, purchase order, job card, receipt, bill and payment is in ERPNext. A paper that is not in ERPNext does not exist for the company.
+2. **No supplier paper outside ERPNext.** Do not write a purchase order, job order or rate confirmation as a document, mail or chat message. Enter it in ERPNext from the buyer's order, or hand the draft to the ERPNext owner through TaskPilot. Only the ERPNext PDF is sent.
+3. **Read the source before you write.** Read the buyer's order and every attachment (shipping marks, packaging, labels, hangtags, tests) before any supplier paper. Enter figures only from the source paper, never from memory or a chat summary.
+4. **Quantity must be covered.** The total of all supplier orders and in-house job cards must equal the buyer quantity, style by style and colour by colour. If it is less on purpose, write the reason and who covers the rest.
+5. **One set of codes.** Every supplier line carries the company's own style code and colour. A supplier's own code can be an extra column, never the only one.
+6. **Never show the buyer to a supplier.** No buyer name, buyer order number or importer address on anything a supplier sees. Buyer-facing carton labels and packing lists are printed by the company from ERPNext.
+7. **Proof before print.** Carton labels and packing lists are made from the buyer's template. Check a proof against the buyer's papers before anything is printed.
+8. **Pre-QA before inspection.** Do not book an outside inspection until the company's own check passes: quantity, labels, colours, sizes and packing list against the buyer's papers.
+9. **Same-day record.** Anything agreed with a buyer or supplier (quantity, rate, date, colour, size) goes into TaskPilot the same day, so ERPNext is updated.
+10. **Only partners approve.** No AI approves a payment, a purchase, a release or a message to an outside party. Nothing goes out without a partner's approval. No AI moves money.
+11. **Flag, do not hide.** If two papers disagree (quantity, code, colour, size, rate, date), stop and tell a partner the same day, with both sources.
+12. **Secrets.** Never write passwords, PINs, one-time codes, bank account numbers or API keys into any file, task or chat.
+
+## When you finish a piece of work
+
+State what you entered or changed in ERPNext, what you could not check, and what needs a partner's decision. Put open items in TaskPilot.

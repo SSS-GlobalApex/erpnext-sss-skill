@@ -1,0 +1,12 @@
+{
+  "name": "sss-globalapex",
+  "description": "Plugins for everyone who works for SSS Global Apex",
+  "owner": { "name": "SSS Global Apex" },
+  "plugins": [
+    {
+      "name": "erpnext-sss",
+      "source": "./plugins/erpnext-sss",
+      "description": "Company working rules and order checks for ERPNext work. Rules only, no business data."
+    }
+  ]
+}
