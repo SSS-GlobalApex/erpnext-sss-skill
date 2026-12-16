@@ -15,16 +15,39 @@ The detailed, private rules are in the company TaskPilot page "Company rules for
 
 ## Install
 
-Claude Code:
+### Claude desktop app (no terminal)
+
+1. Open **Customize** in the sidebar, then **Plugins**.
+2. Select **Add marketplace** and enter `SSS-GlobalApex/erpnext-sss-skill`.
+3. Install the plugin **erpnext-sss** from that marketplace.
+
+The plugin is saved to your account, so its skills also work in chat and in Claude Code.
+
+### Claude Code (terminal)
 
 ```
 claude plugin marketplace add SSS-GlobalApex/erpnext-sss-skill
 claude plugin install erpnext-sss@sss-globalapex
 ```
 
-Claude app: zip the folder `plugins/erpnext-sss/skills/company-rules` (and `order-cross-check`) and upload each under Skills.
+Inside a Claude Code session, the same with slash commands:
 
-Other agents: each skill is a plain `SKILL.md` folder and can be copied as it is.
+```
+/plugin marketplace add SSS-GlobalApex/erpnext-sss-skill
+/plugin install erpnext-sss@sss-globalapex
+```
+
+Check: `claude plugin list` shows `erpnext-sss@sss-globalapex` as enabled.
+
+### Get updates
+
+```
+claude plugin marketplace update sss-globalapex
+```
+
+### Other agents
+
+Each skill is a plain `SKILL.md` folder under `plugins/erpnext-sss/skills/` and can be copied as it is.
 
 ## Update
 
