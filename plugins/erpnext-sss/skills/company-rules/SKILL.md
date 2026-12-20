@@ -30,6 +30,15 @@ The current, detailed rules are in the company TaskPilot workspace, in the page 
 11. **Flag, do not hide.** If two papers disagree (quantity, code, colour, size, rate, date), stop and tell a partner the same day, with both sources.
 12. **Secrets.** Never write passwords, PINs, one-time codes, bank account numbers or API keys into any file, task or chat.
 
+## Payment booking rules
+
+13. **Search before you book.** More than one Claude books payments. Before you make an entry, search Journal Entry, Payment Entry, Purchase Invoice and Bank Transaction by amount, date (plus or minus 3 days) and reference. If an entry exists, do not make a second one.
+14. **Use the bank's reference, not the portal ID.** In the Reference No (cheque_no / reference_no) field, put the reference that the bank statement shows: the NEFT UTR (starts with the bank code, for example "IN4..."), the IMPS RRN (12 digits) or the internal transfer number. The internet-banking "payment ID" on the receipt PDF is not on the statement. If you only have the portal ID, write it in the remark, and use the bank's reference when the bank line arrives.
+15. **Close the loop with the bank line.** After you submit a bank payment, find its Bank Transaction. Its status must be "Reconciled". If it is not, match it in the Bank Reconciliation Tool, or tell the ERPNext owner. A payment is not done until its bank line is matched.
+16. **Staff advances use the Employee Advance form.** A salary advance or a cash advance to an employee is an Employee Advance record, paid against that record. Do not book it as a plain journal entry, because payroll cannot then deduct it.
+17. **Labour payments carry the worker list.** Every labour payment has an attached list: date, worker name, days or half days, and rate. Book factory labour to the account that the live rules page names. If the list is missing, say so in the remark and put an open item in TaskPilot.
+18. **Same account for the same thing.** Before you choose an expense account, look at how the last similar payment was booked. If you want to use a different account, ask the ERPNext owner first.
+
 ## When you finish a piece of work
 
 State what you entered or changed in ERPNext, what you could not check, and what needs a partner's decision. Put open items in TaskPilot.
