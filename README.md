@@ -1,6 +1,6 @@
 # erpnext-sss-skill
 
-One plugin with the company's working rules for ERPNext work. Every Claude that works for the company loads it: partners, staff, and later other agents.
+One plugin with the company's working rules, the map of all company tools, and the order checks. Every Claude that works for the company loads it: partners, staff, and later other agents.
 
 **This repository is public.** It holds rules only. Never commit buyer or supplier names, prices, order numbers, bank details, mail addresses, links with tokens, or logins. `scripts/check_public_safe.sh` runs on every push and fails when it finds such data.
 

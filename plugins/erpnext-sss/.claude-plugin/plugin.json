@@ -1,7 +1,7 @@
 {
   "name": "erpnext-sss",
   "description": "Company working rules, the map of all company tools, and order checks for running the leather export business on ERPNext. Rules only, no business data.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": { "name": "SSS Global Apex" },
   "repository": "https://github.com/SSS-GlobalApex/erpnext-sss-skill",
   "keywords": ["erpnext", "export", "purchase-order", "quality"]

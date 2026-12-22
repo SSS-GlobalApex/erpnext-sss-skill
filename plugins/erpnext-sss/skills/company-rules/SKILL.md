@@ -27,7 +27,7 @@ The current, detailed rules are in the company TaskPilot workspace, in the page 
 7. **Proof before print.** Carton labels and packing lists are made from the buyer's template. Check a proof against the buyer's papers before anything is printed.
 8. **Pre-QA before inspection.** Do not book an outside inspection until the company's own check passes: quantity, labels, colours, sizes and packing list against the buyer's papers.
 9. **Same-day record.** Anything agreed with a buyer or supplier (quantity, rate, date, colour, size) goes into TaskPilot the same day, so ERPNext is updated.
-10. **Only partners approve.** No AI approves a payment, a purchase, a release or a message to an outside party. Nothing goes out without a partner's approval. No AI moves money.
+10. **Only partners approve.** No AI approves a payment, a purchase, a release or a message to an outside party. Nothing goes out without a partner's approval. No AI moves money. A GitHub pull request is approved and merged only by the partner named for this on the live rules page.
 11. **Flag, do not hide.** If two papers disagree (quantity, code, colour, size, rate, date), stop and tell a partner the same day, with both sources.
 12. **Secrets.** Never write passwords, PINs, one-time codes, bank account numbers or API keys into any file, task or chat.
 
@@ -44,6 +44,15 @@ The current, detailed rules are in the company TaskPilot workspace, in the page 
 
 19. **Read the whole thread first.** Before you draft or send a reply, read every mail in the thread, with the replies that our side already sent from the shared mailbox. Never answer on top of an answer.
 20. **Own your question.** When you ask a buyer, a supplier or a partner something, check for the answer yourself and follow up. Do not leave it to a person to notice.
+
+## Purchase, cost and guess rules
+
+21. **GST bills need the real invoice number and the GSTIN.** A purchase invoice with GST must carry the supplier's own invoice number and the supplier's GSTIN. If either is missing, flag it. Do not invent a number.
+22. **A supplier advance is linked to its purchase order.** An advance paid before the bill is an advance against that supplier, linked to the purchase order.
+23. **Never guess a figure.** Enter a number, a code, a colour or a date only from the source paper. If it is not there, leave it open and say so.
+24. **Use the right cost project.** Costs of a buyer order go to that order's project. General factory costs go to factory overhead. Office costs go to office overhead. Samples with no buyer order go to samples.
+25. **A partner's own payment uses that partner's expense advance ledger.** A small payment that a partner made from his own account is booked against that partner's expense advance ledger. A top-up of that float from the company account is not an expense.
+26. **A material advance is settled by an expense claim.** When the bills come, settle the material advance with an expense claim. Do not leave it as an open journal entry.
 
 ## When you finish a piece of work
 
