@@ -14,6 +14,7 @@ The current, detailed rules are in the company TaskPilot workspace, in the page 
 1. Open that page with the TaskPilot connector before you start the work.
 2. If the page and this file disagree, the page is correct.
 3. If you cannot open the page, tell the person, and follow the fixed rules below. Do not guess the rest.
+4. For the map of all company tools (which tool holds what, and who works in it), read the `company-systems` skill.
 
 ## Fixed rules
 
@@ -38,6 +39,11 @@ The current, detailed rules are in the company TaskPilot workspace, in the page 
 16. **Staff advances use the Employee Advance form.** A salary advance or a cash advance to an employee is an Employee Advance record, paid against that record. Do not book it as a plain journal entry, because payroll cannot then deduct it.
 17. **Labour payments carry the worker list.** Every labour payment has an attached list: date, worker name, days or half days, and rate. Book factory labour to Manufacturing Charges, with the factory overhead project (not the order project). If the list is missing, say so in the remark and put an open item in TaskPilot.
 18. **Same account for the same thing.** Before you choose an expense account, look at how the last similar payment was booked. If you want to use a different account, ask the ERPNext owner first.
+
+## Mail and message rules
+
+19. **Read the whole thread first.** Before you draft or send a reply, read every mail in the thread, with the replies that our side already sent from the shared mailbox. Never answer on top of an answer.
+20. **Own your question.** When you ask a buyer, a supplier or a partner something, check for the answer yourself and follow up. Do not leave it to a person to notice.
 
 ## When you finish a piece of work
 

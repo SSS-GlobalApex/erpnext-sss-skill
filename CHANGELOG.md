@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+
+- New skill `company-systems`: the map of all company tools, which one holds the truth for what, the Paperclip agents, how to ask a partner, and how to report a change. It also tells each Claude how to see that its copy is old.
+- `company-rules`: new mail rules 19 and 20 (read the whole thread first, own your question).
+
 ## 0.2.0
 
 - `company-rules`: new payment booking rules 13 to 18 (search before you book, bank reference not portal ID, match the bank line, Employee Advance for staff advances, worker list for labour, same account for the same thing). Factory labour goes to Manufacturing Charges, factory overhead.
