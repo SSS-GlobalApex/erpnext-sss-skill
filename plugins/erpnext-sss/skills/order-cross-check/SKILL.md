@@ -7,7 +7,7 @@ description: Compare a buyer's order with the supplier orders, job cards, goods 
 
 This skill is PUBLIC. Do not write real names, prices or order numbers into this file. Write them only in your report to the partner.
 
-Run the company-rules skill first.
+Run the company-rules skill first. Also read the company-systems skill.
 
 ## What to collect
 

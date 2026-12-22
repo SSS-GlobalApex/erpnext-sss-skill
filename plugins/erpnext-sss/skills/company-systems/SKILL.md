@@ -10,26 +10,28 @@ This skill is PUBLIC. It holds no names of people, buyers or suppliers, no price
 ## 1. Check that you have the newest rules
 
 1. Read the newest version number in https://raw.githubusercontent.com/SSS-GlobalApex/erpnext-sss-skill/main/CHANGELOG.md
-2. This file belongs to version 0.3.0. If the number there is higher, tell the person: "The company plugin has an update." Read the new files from the same repository and follow them for this work.
+2. This file belongs to version 0.3.1. If the number there is higher, tell the person: "The company plugin has an update." Read the new files from the same repository and follow them for this work.
 3. If you cannot open it, say so once and continue.
 
 ## 2. Which tool holds the truth
+
+Check which company a record belongs to before you enter it. The live rules page explains it.
 
 | Subject | Tool | Notes |
 |---|---|---|
 | Orders, purchases, stock, job cards, bills, payments, staff, costs | **ERPNext** | The only source. If another tool disagrees, ERPNext is checked against the source paper and corrected there. |
 | Decisions, open work, ideas, the live rules page | **TaskPilot** (the leather brand's project) | Finished work goes to a Done page. Pending work is a task. |
-| Mails with buyers, suppliers, bank and authorities | **Company mailbox** (Inbox connector) | More than one person and more than one Claude use it. |
-| Fast talk with staff, suppliers and partners; slips, photos, voice notes | **WhatsApp connector** | A chat is not a record. Put the result in ERPNext or TaskPilot. |
+| Mails with buyers, suppliers, bank and authorities | **Company mailbox** (Inbox connector) | More than one person and more than one Claude use it. A Paperclip agent never sends. It makes a draft. A Paperclip agent reads only bank alerts and supplier bills or receipts. It does not open buyer mails. |
+| Fast talk with staff, suppliers and partners; slips, photos, voice notes | **WhatsApp connector** | A chat is not a record. Put the result in ERPNext or TaskPilot. A Paperclip agent sends nothing on WhatsApp, except a question to the partners' group when a partner gave it a tool for that. Without that tool it puts the question on its Paperclip issue. It reads only the chats it is given. |
 | Receipts that a partner gives to the payments agent | **Slack** | The agent answers in the thread of that message. |
 | Work of the AI agents, reviews, approval cards | **Paperclip** | See section 4. |
 | Content, products and search text of the two brand websites | **Website admin panel** | Draft, preview, review, then a partner approves the publish. |
 | Content of the company website | **Company website admin panel** | It has no draft and no undo. A partner says yes before each save. |
 | Product photos, white shots, captions, campaigns | **Studio** | Some actions cost money. A partner says yes first. |
-| Code and this skill | **GitHub** | Changes go through a pull request. |
+| Code and this skill | **GitHub** | Changes go through a pull request. Only the partner named for this on the live rules page approves a pull request or merges. No AI merges. |
 | Daily factory work of the staff | **Store app** | Staff use only the app. The ERPNext desk is for partners. |
 
-If a tool is missing in your session, say which one. Do not guess its content and do not look for another way in.
+If a tool is missing in your session, say which one. Do not guess its content and do not look for another way in. If a tool refuses, stop that step and report the refusal. A Paperclip agent writes `TOOL MISSING: <name>` on the issue and stops. It does not raise a connect request.
 
 ## 3. Before you act
 
@@ -43,7 +45,7 @@ If a tool is missing in your session, say which one. Do not guess its content an
 
 | Job | What it does | What it never does |
 |---|---|---|
-| Payments and daily operations | Drafts entries from receipts and bank alerts, attaches the papers | Submit, pay, send |
+| Payments and daily operations | Drafts entries from receipts and bank alerts, attaches the papers | Submit, pay, send, book money that comes in |
 | ERPNext checks, company website, Studio, this skill | Daily read-only checks; manages these projects | Merge, deploy, save without a yes |
 | Web and search text of the two brand websites | Drafts and previews, daily check | Publish without a partner's card |
 | Reviewer | Checks the work of the other agents | Do the work itself |
@@ -55,7 +57,7 @@ If a tool is missing in your session, say which one. Do not guess its content an
 
 - Ask only what a partner alone can answer. Put all questions in one short list.
 - Technology and ERPNext questions, and business, buyer and supplier questions, go to different partners. The live rules page names them.
-- Urgent questions go to the partners' WhatsApp group. Other questions go to TaskPilot.
+- A partner's Claude may put an urgent question in the partners' WhatsApp group. Other questions go to TaskPilot. A Paperclip agent sends nothing on WhatsApp, except a question to the partners' group when a partner gave it a tool for that. Without that tool it puts the question on its Paperclip issue.
 - After you ask, you own the answer. Check for it before you ask again.
 
 ## 6. When something changes
