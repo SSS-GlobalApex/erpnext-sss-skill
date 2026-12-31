@@ -42,7 +42,7 @@ The current, detailed rules are in the company TaskPilot workspace, in the page 
 
 ## Mail and message rules
 
-19. **Read the whole thread first.** Before you draft or send a reply, read every mail in the thread, with the replies that our side already sent from the shared mailbox. Never answer on top of an answer.
+19. **Read the whole thread first.** Read every mail in the thread, with the replies that our side already sent from the shared mailbox. A Paperclip agent makes a draft and does not send. Other Claudes still never answer on top of an answer.
 20. **Own your question.** When you ask a buyer, a supplier or a partner something, check for the answer yourself and follow up. Do not leave it to a person to notice.
 
 ## Purchase, cost and guess rules
