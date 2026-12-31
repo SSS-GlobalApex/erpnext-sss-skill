@@ -11,7 +11,7 @@ Run the company-rules skill first. Also read the company-systems skill.
 
 ## What to collect
 
-For one buyer order, read each paper at its source (the mail attachment, the ERPNext record, the photo). Do not use a summary.
+For one buyer order, read each paper at the source you are allowed to open. If you cannot open buyer mail, mark those checks `cannot check`. Do not guess the missing mail. Do not use a summary.
 
 1. Buyer order and every attachment: lines, style codes, colours, sizes, quantity, ship date, label template, packaging and importer rules, hangtag, tests.
 2. ERPNext Sales Order.
