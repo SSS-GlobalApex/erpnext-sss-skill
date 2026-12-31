@@ -10,7 +10,7 @@ This skill is PUBLIC. It holds no names of people, buyers or suppliers, no price
 ## 1. Check that you have the newest rules
 
 1. Read the newest version number in https://raw.githubusercontent.com/SSS-GlobalApex/erpnext-sss-skill/main/CHANGELOG.md
-2. This file belongs to version 0.3.2. If the number there is higher, tell the person: "The company plugin has an update." Read the new files from the same repository and follow them for this work.
+2. This file belongs to version 0.3.3. If the number there is higher, tell the person: "The company plugin has an update." Read the new files from the same repository and follow them for this work.
 3. If you cannot open it, say so once and continue.
 
 ## 2. Which tool holds the truth

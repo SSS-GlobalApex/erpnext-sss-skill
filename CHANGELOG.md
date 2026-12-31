@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.3
+
+- `company-rules` rule 19: read the whole thread first. A Paperclip agent makes a draft and does not send. Other Claudes still never answer on top of an answer.
+
 ## 0.3.2
 
 - `order-cross-check`: read each paper at the source you are allowed to open. If you cannot open buyer mail, mark those checks `cannot check`. Do not guess the missing mail.
